@@ -3,7 +3,9 @@ Esta wiki contempla a documentação do projeto HabitsTodo, considerando as deci
 
 ## Conteúdos
 
-- [Estrutura de diretórios e arquitetura](#estrutura-de-diretórios-e-arquitetura)
+- [Estrutura do projeto](#estrutura-do-projeto)
+  - [Diretórios](#diretórios)
+  - [Arquitetura](#arquitetura)
 - [Fluxos de autenticação](#fluxos-de-autenticação)
 - [Padrões e nomenclaturas](#padrões-e-nomenclaturas)
 - [Logs da aplicação](#logs-da-aplicação)
@@ -11,9 +13,27 @@ Esta wiki contempla a documentação do projeto HabitsTodo, considerando as deci
   - [Fluxo de trabalho](#fluxo-de-trabalho)
   - [Pull requests](#pull-requests)
 
-## Estrutura de diretórios e arquitetura
+## Estrutura do projeto
 
-...
+### Diretórios
+
+As pastas referentes aos pacotes e implementações do projeto estão descritas a seguir, considerando-as a partir da raiz do repositório:
+
+- [`./cmd/habits-todo-backend/main.go`](https://github.com/scienceandcode/habits-todo-backend/tree/main/cmd/habits-todo-backend): Diretório com o arquivo base de execução do projeto, sendo o ponto de entrada para inicializar a API HabitsTodo. O HabitsTodo é um projeto **_API First_**, ou seja, todas as funcionalidades do projeto possuem como ponto de entrada um *endpoint* da API;
+- [`./internal`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal): Pasta com as implementações internas e definições relativas à API e domínio do projeto. As implementações presentes nesse diretório se limitam apenas ao projeto habits-todo-backend e nunca são expostos para outros contextos;
+  - [`./internal/api`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/api): Implementação dos componentes de API (Controladores, rotas e services);
+    - [`./internal/api/route`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/api/route): Os arquivos deste diretório são importados em [`./internal/server`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/server) e são utilizados para registrar as rotas da API referentes a cada recurso do sistema, estes arquivos por sua vez referenciam o controller e as funções que receberão a requisição em [`./internal/api/controller`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/api/controller);
+    - [`./internal/api/controller`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/api/controller): Controladores HTTP, responsável por receber as requisições com seus caminhos registrados no diretório de rotas, enviar as informações para processamento da lógica de negócio nos arquivos presentes em [`./internal/api/service`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/api/service) e devolver as respostas HTTP ao cliente API;
+    - [`./internal/api/service`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/api/service): Implementações de arquivos com as regras de negócio e casos de uso da aplicação, recebendo informações de controllers (ou outros services) para realizar processamentos de dados e obtenções / envio dos dados para o banco de dados utilizando a camada [`./internal/repository`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/repository). Esta camada também é responsável por realizar validações e retornar erros quando necessário.
+  - [`./internal/db`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/db): Arquivos que estabelecem conexão com o banco de dados na inicialização da aplicação. A conexão é posteriormente usada nos arquivos implementados em [`./internal/repository`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/repository);
+  - [`./internal/model`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/model): Representação das entidades de persistência da aplicação (utilizando o [GORM](https://gorm.io)). Cada model representa uma tabela do banco de dados;
+  - [`./internal/repository`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/repository): Arquivos de comunicação com o banco de dados através das entidades presentes em [`./internal/model`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/model);
+  - [`./internal/server`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/server): Diretório com os arquivos relativos à configuração ao startar aplicação, com o início do servidor HTTP e configuração do handler de execução do projeto (AWS Lambda ou GIN local).
+
+
+### Arquitetura
+
+
 
 ## Fluxos de autenticação
 
