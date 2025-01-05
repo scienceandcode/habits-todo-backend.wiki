@@ -31,7 +31,7 @@ As pastas referentes aos pacotes e implementações do projeto estão descritas 
   - [`./internal/server`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/server): Diretório com os arquivos relativos à configuração ao startar aplicação, com o início do servidor HTTP e configuração do handler de execução do projeto (AWS Lambda ou GIN local).
 - [`./pkg`](https://github.com/scienceandcode/habits-todo-backend/tree/main/pkg): Diretório com arquivos e implementações reutilizáveis, que podem ser livremente importados para as demais camadas do projeto. Os arquivos desse diretório são passíveis de serem compartilhadas com contextos externos ao projeto. Portanto, nenhuma implementação nesse diretório pode depender de arquivos presentes em `./internal`.
   - [`./pkg/common`](https://github.com/scienceandcode/habits-todo-backend/tree/main/pkg/common): Funções e helpers comuns que podem ser reutilizados em qualquer camada do projeto.
-- [`./pkg/integration`](https://github.com/scienceandcode/habits-todo-backend/tree/main/pkg/integration): Representação de estruturas referentes a sistemas externos que eventualmente são utilizados dentro do contexto desse projeto. EX: Estruturas de dados retornadas por APIs terceiras (Google, Notion, etc).
+  - [`./pkg/integration`](https://github.com/scienceandcode/habits-todo-backend/tree/main/pkg/integration): Representação de estruturas referentes a sistemas externos que eventualmente são utilizados dentro do contexto desse projeto. EX: Estruturas de dados retornadas por APIs terceiras (Google, Notion, etc).
 
 ### Arquitetura
 
