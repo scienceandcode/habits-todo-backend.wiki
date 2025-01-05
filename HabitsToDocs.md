@@ -8,7 +8,9 @@ Esta wiki contempla a documentação do projeto HabitsTodo, considerando as deci
 - [Entidades](#entidades)
 - [Padrões e nomenclaturas](#padrões-e-nomenclaturas)
 - [Logs da aplicação](#logs-da-aplicação)
-
+- [Contribuindo com o projeto](#contribuindo-com-o-projeto)
+  - [Fluxo de trabalho](#fluxo-de-trabalho)
+  - [Pull requests](#pull-requests)
 
 ## Estrutura de diretórios e arquitetura
 
@@ -34,4 +36,4 @@ Esta wiki contempla a documentação do projeto HabitsTodo, considerando as deci
 
 ### Fluxo de trabalho
 
-### Pull Requests
+### Pull requests
