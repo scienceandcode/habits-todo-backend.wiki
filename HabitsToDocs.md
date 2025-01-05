@@ -46,6 +46,11 @@ As pastas referentes aos pacotes e implementações do projeto estão descritas 
 
 ### Arquitetura
 
+Levando em consideração a estrutura de [diretórios](#diretórios) da aplicação, todo arquivo com código `.go` no início de sua declaração possui um `package` baseado no diretório, para dar contexto referente às responsabilidades de implementação da estrutura e funções presentes no arquivo. 
+O diagrama abaixo demonstra a arquitetura e a interação entre os componentes no projeto e referencia em cada contexto a qual package os componentes se referem:
+
+![image](https://github.com/user-attachments/assets/3a6477f7-2586-42a5-ae59-107ac9c8ef9c)
+
 
 
 ## Fluxos de autenticação
