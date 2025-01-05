@@ -29,3 +29,9 @@ Esta wiki contempla a documentação do projeto HabitsTodo, considerando as deci
 ## Logs da aplicação
 
 ...
+
+## Contribuindo com o projeto
+
+### Fluxo de trabalho
+
+### Pull Requests
