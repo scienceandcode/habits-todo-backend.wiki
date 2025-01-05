@@ -26,6 +26,6 @@ Esta wiki contempla a documentação do projeto HabitsTodo, considerando as deci
 
 ...
 
-## Logs
+## Logs da aplicação
 
 ...
