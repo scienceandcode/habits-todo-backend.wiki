@@ -1,5 +1,5 @@
 
-Esta wiki contempla a documentação do projeto HabitsTodo, considerando as decisões técnicas e fluxos importantes da aplicação.
+Esta página contempla a documentação do projeto HabitsTodo, considerando as decisões técnicas e fluxos importantes da aplicação.
 
 ## Conteúdos
 
