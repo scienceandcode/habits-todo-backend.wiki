@@ -1,4 +1,4 @@
-Bem-vindo à wiki do HabitsTodo! Aqui você encontrará todas as informações necessárias para entender ou contribuir com o projeto
+Bem-vindo à wiki do HabitsTodo! Aqui você encontrará todas as informações necessárias para entender ou contribuir com o projeto.
 
 # Conteúdos
 
