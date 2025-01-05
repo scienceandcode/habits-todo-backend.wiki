@@ -1,5 +1,5 @@
 
-Esta página contempla a documentação do projeto HabitsTodo, considerando as decisões técnicas e fluxos importantes da aplicação.
+Esta página contempla a documentação técnica do projeto HabitsTodo, considerando algumas estruturas, decisões e fluxos importantes da aplicação.
 
 ## Conteúdos
 
