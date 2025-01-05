@@ -6,8 +6,8 @@ Esta wiki contempla a documentação do projeto HabitsTodo, considerando as deci
 - [Estrutura de diretórios e arquitetura](#estrutura-de-diretórios-e-arquitetura)
 - [Fluxos de autenticação](#fluxos-de-autenticação)
 - [Entidades](#entidades)
-- [Padrões e nomenclaturas](#padroes-e-nomenclaturas)
-- [Logs da aplicação](#logs-da-aplicacao)
+- [Padrões e nomenclaturas](#padrões-e-nomenclaturas)
+- [Logs da aplicação](#logs-da-aplicação)
 
 
 ## Estrutura de diretórios e arquitetura
