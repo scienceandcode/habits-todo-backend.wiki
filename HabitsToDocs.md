@@ -7,7 +7,6 @@ Esta página contempla a documentação técnica do projeto HabitsTodo, consider
   - [Diretórios](#diretórios)
   - [Arquitetura](#arquitetura)
 - [Fluxos de autenticação](#fluxos-de-autenticação)
-- [Padrões e nomenclaturas](#padrões-e-nomenclaturas)
 - [Logs da aplicação](#logs-da-aplicação)
 - [Contribuindo com o projeto](#contribuindo-com-o-projeto)
   - [Fluxo de trabalho](#fluxo-de-trabalho)
@@ -38,10 +37,6 @@ As pastas referentes aos pacotes e implementações do projeto estão descritas 
 
 
 ## Fluxos de autenticação
-
-...
-
-## Padrões e nomenclaturas
 
 ...
 
