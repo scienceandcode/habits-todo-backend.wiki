@@ -2,4 +2,4 @@ Bem-vindo à wiki do HabitsTodo! Aqui você encontrará todas as informações n
 
 # Conteúdos
 
-- [HabitsToDocs](https://github.com/scienceandcode/habits-todo-backend/wiki/HabitsToDocs): Documentação técnica do projeto, explicando as estruturas e fluxos do projeto.
+- [HabitsToDocs - Technical reference](https://github.com/scienceandcode/habits-todo-backend/wiki/HabitsToDocs-%E2%80%90-Technical-reference): Documentação técnica do projeto com explicações da arquitetura, fluxos e decisões tomadas no projeto.
