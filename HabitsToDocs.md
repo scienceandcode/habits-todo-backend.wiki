@@ -22,7 +22,7 @@ As pastas referentes aos pacotes e implementações do projeto estão descritas 
 
 - [`./internal`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal): Implementações internas e definições relativas à API e domínio do projeto. As implementações presentes nesse diretório se limitam apenas ao projeto habits-todo-backend e nunca são expostos para outros contextos;
 
-  - [`./internal/api`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/api): Implementação dos componentes de API (Controladores, rotas e services);
+  - [`./internal/api`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/api): Implementação dos componentes de API (Controladores, rotas, services e parsers de request ou response);
 
     - [`./internal/api/route`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/api/route): Os arquivos deste diretório são importados em [`./internal/server`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/server) e são utilizados para registrar as rotas da API referentes a cada recurso do sistema, estes arquivos por sua vez referenciam o controller e as funções que receberão a requisição em [`./internal/api/controller`](https://github.com/scienceandcode/habits-todo-backend/tree/main/internal/api/controller);
 
@@ -49,7 +49,7 @@ As pastas referentes aos pacotes e implementações do projeto estão descritas 
 Levando em consideração a estrutura de [diretórios](#diretórios) da aplicação, todo arquivo com código `.go` no início de sua declaração possui um `package` baseado no diretório, para dar contexto referente às responsabilidades de implementação da estrutura e funções presentes no arquivo. 
 O diagrama abaixo demonstra a arquitetura e a interação entre os componentes no projeto e referencia em cada contexto a qual package os componentes se referem:
 
-![image](https://github.com/user-attachments/assets/3a6477f7-2586-42a5-ae59-107ac9c8ef9c)
+![image](https://github.com/user-attachments/assets/5a83505a-b8e1-472c-bb8e-bb81267ef82b)
 
 
 
