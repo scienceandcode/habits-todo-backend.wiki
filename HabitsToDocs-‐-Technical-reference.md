@@ -65,7 +65,7 @@ O diagrama abaixo demonstra a arquitetura e a interação entre os componentes n
 
 #### Diagrama de autenticação e autorização 
 
-Com o intuito de poder realizar integrações com o google agenda via API e obter informações como e-mail, foto de perfil e informações básicas para a integração com o HabisTodo. Foi realizado um fluxo de autorização com o google, diagramado a seguir:
+Com o intuito de poder realizar integrações com o google agenda via API e obter informações como e-mail, foto de perfil e informações básicas para a integração com o HabisTodo, foi realizado um fluxo de autorização com o google, diagramado a seguir:
 
 ![google-authorization](https://github.com/user-attachments/assets/800d61bf-6f6b-4b6a-9116-6b57f3c9c9f4)
 
@@ -73,23 +73,66 @@ Com o intuito de poder realizar integrações com o google agenda via API e obte
 
 Caso você deseje permitir o funcionamento da integração com o google localmente, você precisará criar um projeto através do [console do google cloud](https://console.cloud.google.com).
 
-1 - Com o login realizado e o google cloud console aberto, clique em "Selecione um projeto":
+1. Com o login realizado e o google cloud console aberto, clique em "Selecione um projeto" ou caso um projeto já esteja selecionado, clique no botão para trocar/ criar um projeto novo:
 ![image](https://github.com/user-attachments/assets/c17a7ff8-2568-4d0a-961a-09447ce10a6b)
 
-2 - Com a modal de projetos aberta, clique em "Novo projeto". Em seguida, preencha o nome do projeto (HabitsTodo), selecione uma organização (opcional), e clique em Criar.
+1. Com a modal de projetos aberta, clique em "Novo projeto". Em seguida, preencha o nome do projeto (HabitsTodo), selecione uma organização (opcional), e clique em Criar.
 
 ![image](https://github.com/user-attachments/assets/ecbc7cd5-7e89-4d51-a599-484570d9e8e2)
 
 ![image](https://github.com/user-attachments/assets/d8176de9-ac7b-4566-a04a-59bdeffcd609)
 
-3 - Com o projeto criado, o google voltará para a tela inicial, você poderá selecionar o projeto criado pela notificação (exemplo na imagem abaixo), ou clicando em "Selecione um projeto" (mesmo botão demonstrado no passo 1): 
+1. Com o projeto criado, o google voltará para a tela inicial, você poderá selecionar o projeto criado pela notificação (exemplo na imagem abaixo), ou clicando em "Selecione um projeto" (mesmo botão demonstrado no passo 1): 
 
 ![image](https://github.com/user-attachments/assets/c6814fb3-73ee-4e12-986a-3771d15a4ff7)
 
-4 - Com o projeto selcionado, a tela abaixo deve aparecer (projeto selecionado no topo da página):
+1. Com o projeto selcionado, a tela abaixo com o menu lateral deve aparecer (projeto já estará selecionado no topo da página):
+
+![image](https://github.com/user-attachments/assets/b169ca21-d2fc-4fe6-8e02-121518bc307f)
+
+1. Iremos ativar o serviço do google agenda no projeto para que o aplicativo HabitsTodo consiga pedir ao usuário acesso à agenda. Para isso navegaremos até "APIs e Serviços" e selecionaremos "APIs e serviços ativados":
+
+![image](https://github.com/user-attachments/assets/f6185ac5-2596-4af8-a9b4-b26f527d81fa)
+
+1. Na tela de APIs e serviços ativados clicaremos em "Ativar APIs e serviços":
+
+![image](https://github.com/user-attachments/assets/6c047d6b-d1b4-40d2-ae74-579703498711)
+
+1. Na tela de APIS e serviços buscaremos pelo calendar e realizaremos a busca:
+
+![image](https://github.com/user-attachments/assets/43ed733b-8aa6-4ea0-b0be-3388ac7c4461)
+
+1. Selecionaremos o Google Calendar API para ativar no projeto, e posteriormente clicaremos em "Ativar":
+
+![image](https://github.com/user-attachments/assets/4be43160-a6bf-4a08-9019-5e286a737cf0)
+
+![image](https://github.com/user-attachments/assets/a1967bfb-7549-4356-833e-0074b06ba790)
+
+1. Após ativar o google calendar, agora podemos clicar no menu "Credenciais", pois iremos realizar criação do cliente OAuth para poder realizar o fluxo de autorização e obter um token através do HabitsTodo.
+
+![image](https://github.com/user-attachments/assets/d6d3000c-1448-40d3-976d-95dd260f2f04)
+
+1. Ao abrir a tela de credenciais, será solicitada a configuração da tela de consentimento antes de ser possível criar o cliente.
+
+![image](https://github.com/user-attachments/assets/16a08cd0-41c7-4eba-8433-f453de3f1632)
+
+1. Clique em "Vamos começar" para prosseguir com a configuração:
+
+![image](https://github.com/user-attachments/assets/43925267-65d5-4532-9bc3-25d4bd4abac4)
+
+1. No primeiro passo, preencha "HabitsTodo" no nome do app, e selecione o seu email:
+
+![image](https://github.com/user-attachments/assets/5c0f8c45-7f04-4db0-9574-018d72d1ab2b)
+
+> Após preencher os dados, siga para o próximo passo.
+
+1. Selecione a opção de público externo e siga para o próximo passo:
+
+![image](https://github.com/user-attachments/assets/7e494062-6263-4a72-87c1-46552f0d6175)
 
 
 
+> OBS: Caso sua conta google seja corporativa, será possível selecionar o público interno para o aplicativo e não será necessário adicionar e-mails de teste para integrar com o projeto localmente
 
 ## Logs da aplicação
 
