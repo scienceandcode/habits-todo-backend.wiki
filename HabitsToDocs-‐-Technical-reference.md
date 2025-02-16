@@ -174,8 +174,17 @@ Atualizaremos agora as variáveis de ambiente no arquivo `.env` relativas à aut
 - Na variável `GOOGLE_CLOUD_CLIENT_ID` informaremos o valor copiado do ID do cliente demonstrado no passo anterior.
 - Na variável `GOOGLE_CLOUD_CLIENT_SECRET` informaremos o valor copiado a chave secreta do client também demonstrada no passo anterior.
 - Na variável `GOOGLE_CLOUD_REDIRECT_URI` é necessário informar a mesma URL de redirecionamento que informamos ao cadastrar o cliente OAuth.
-- Na variável `GOOGLE_CLOUD_AUTH_STATE_SECRET_KEY` é necessário informar um valor/ chave secreta de sua livre escolha, este deve ser um valor aleatório conhecido apenas na sua máquina local. O state é usado para gerar o link de autorização e é validado ao tentar gerar um token no google, desta forma garantimos que o fluxo de autorização iniciou sempre pelo HabitsTodo e não alguém externo.
+- Na variável `GOOGLE_CLOUD_AUTH_STATE_SECRET_KEY` é necessário informar um valor/ chave secreta de sua livre escolha, este deve ser um valor aleatório conhecido apenas na sua máquina local. O state é usado para gerar o link de autorização e é validado ao tentar gerar um token no google, desta forma garantimos que o fluxo de autorização iniciou sempre pelo HabitsTodo e de algum local externo.
 
+Após configurar as variáveis, iremos permitir a autorização do aplicativo de teste para a sua conta google.
+
+Voltando para o seu google cloud console, clique em "Público-alvo" para adicionar seu e-mail como e-mail de teste e permitir a autorização da aplicação em sua conta google.
+
+![image](https://github.com/user-attachments/assets/54b9798c-f0bb-4e72-90db-de125a9ead4d)
+
+Informe seu e-mail google (preferencialmente o mesmo logado no google cloud console) e clique em salvar.
+
+![image](https://github.com/user-attachments/assets/d3eef7ac-78a1-4e30-bb49-3511b7e8f64f)
 
 
 ## Logs da aplicação
