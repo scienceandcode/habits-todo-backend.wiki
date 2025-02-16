@@ -74,6 +74,7 @@ Com o intuito de poder realizar integrações com o google agenda via API e obte
 Caso você deseje permitir o funcionamento da integração com o google localmente, você precisará criar um projeto através do [console do google cloud](https://console.cloud.google.com).
 
 1. Com o login realizado e o google cloud console aberto, clique em "Selecione um projeto" ou caso um projeto já esteja selecionado, clique no botão para trocar/ criar um projeto novo:
+
 ![image](https://github.com/user-attachments/assets/c17a7ff8-2568-4d0a-961a-09447ce10a6b)
 
 1. Com a modal de projetos aberta, clique em "Novo projeto". Em seguida, preencha o nome do projeto (HabitsTodo), selecione uma organização (opcional), e clique em Criar.
@@ -165,6 +166,16 @@ Caso você deseje permitir o funcionamento da integração com o google localmen
 1. Com a tela do cliente OAuth aberto, teremos acesso à informação do id de cliente e chave secreta:
 
 ![image](https://github.com/user-attachments/assets/70e6b54f-36ce-418d-b870-d64c5bc0bfd0)
+
+1. Atualizaremos agora as variáveis de ambiente no arquivo `.env` relativas à autenticação google:
+
+![image](https://github.com/user-attachments/assets/b071e1f6-538c-43fc-bd34-b321b656445b)
+
+- Na variável `GOOGLE_CLOUD_CLIENT_ID` informaremos o valor copiado do ID do cliente demonstrado no passo anterior.
+- Na variável `GOOGLE_CLOUD_CLIENT_SECRET` informaremos o valor copiado a chave secreta do client também demonstrada no passo anterior.
+- Na variável `GOOGLE_CLOUD_REDIRECT_URI` é necessário informar a mesma URL de redirecionamento que informamos ao cadastrar o cliente OAuth.
+- Na variável `GOOGLE_CLOUD_AUTH_STATE_SECRET_KEY` é necessário informar um valor/ chave secreta de sua livre escolha, este deve ser um valor aleatório conhecido apenas na sua máquina local. O state é usado para gerar o link de autorização e é validado ao tentar gerar um token no google, desta forma garantimos que o fluxo de autorização iniciou sempre pelo HabitsTodo e não alguém externo.
+
 
 
 ## Logs da aplicação
