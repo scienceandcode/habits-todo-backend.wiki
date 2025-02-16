@@ -8,6 +8,8 @@ Esta página contempla a documentação técnica do projeto HabitsTodo, consider
   - [Arquitetura](#arquitetura)
 - [Fluxos de autenticação e autorização](#fluxos-de-autenticação-e-autorização)
   - [Google](#google)
+    - [Diagrama de autenticação e autorização](#diagrama-de-autenticação-e-autorização)
+    - [Configurando a integração google para testes locais](#configurando-a-integração-google-para-testes-locais)
 - [Logs da aplicação](#logs-da-aplicação)
 - [Contribuindo com o projeto](#contribuindo-com-o-projeto)
   - [Fluxo de trabalho](#fluxo-de-trabalho)
