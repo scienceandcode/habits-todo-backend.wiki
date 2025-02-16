@@ -130,9 +130,27 @@ Caso você deseje permitir o funcionamento da integração com o google localmen
 
 ![image](https://github.com/user-attachments/assets/7e494062-6263-4a72-87c1-46552f0d6175)
 
-
-
 > OBS: Caso sua conta google seja corporativa, será possível selecionar o público interno para o aplicativo e não será necessário adicionar e-mails de teste para integrar com o projeto localmente
+
+1. Preencha os dados de contato da sua conta google (preferencialmente o mesmo email que você está utilizando), e siga para o próxomo passo.
+
+![image](https://github.com/user-attachments/assets/9da692db-3a33-4e30-9bd4-c1fd43be9ab1)
+
+1. Concorde com os termos google e prossiga. Ao concluir essa etapa, clique em "Criar" para concluir o processo.
+
+![image](https://github.com/user-attachments/assets/8c204857-4145-41e1-965e-e1d62edcd2bb)
+
+1. Na tela "Visão Geral de OAuth" aberta em seguida, podemos voltar para o processo de criar as credenciais do aplicativo que integrará localmente no projeto. Seguiremos para "Clientes":
+
+![image](https://github.com/user-attachments/assets/b1822ce3-e609-4ad1-8fb4-2974bb6b55c3)
+
+1. Podemos então clicar em "Criar cliente":
+
+![image](https://github.com/user-attachments/assets/91b300e7-cdd6-4065-ae37-2b535745cd7f)
+
+1. Selecione o tipo de aplicativo como "Aplicativo da Web":
+
+![image](https://github.com/user-attachments/assets/807ba2c9-2a10-4717-aec3-5237e60e3ceb)
 
 ## Logs da aplicação
 
