@@ -6,7 +6,8 @@ Esta página contempla a documentação técnica do projeto HabitsTodo, consider
 - [Estrutura do projeto](#estrutura-do-projeto)
   - [Diretórios](#diretórios)
   - [Arquitetura](#arquitetura)
-- [Fluxos de autenticação](#fluxos-de-autenticação)
+- [Fluxos de autenticação e autorização](#fluxos-de-autenticação-e-autorização)
+  - [Google](#google)
 - [Logs da aplicação](#logs-da-aplicação)
 - [Contribuindo com o projeto](#contribuindo-com-o-projeto)
   - [Fluxo de trabalho](#fluxo-de-trabalho)
@@ -58,11 +59,9 @@ O diagrama abaixo demonstra a arquitetura e a interação entre os componentes n
 
 ![image](https://github.com/user-attachments/assets/5a83505a-b8e1-472c-bb8e-bb81267ef82b)
 
+## Fluxos de autenticação e autorização
 
-
-## Fluxos de autenticação
-
-...
+### Google
 
 ## Logs da aplicação
 
