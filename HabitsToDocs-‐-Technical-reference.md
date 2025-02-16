@@ -73,6 +73,24 @@ Com o intuito de poder realizar integrações com o google agenda via API e obte
 
 Caso você deseje permitir o funcionamento da integração com o google localmente, você precisará criar um projeto através do [console do google cloud](https://console.cloud.google.com).
 
+1 - Com o login realizado e o google cloud console aberto, clique em "Selecione um projeto":
+![image](https://github.com/user-attachments/assets/c17a7ff8-2568-4d0a-961a-09447ce10a6b)
+
+2 - Com a modal de projetos aberta, clique em "Novo projeto". Em seguida, preencha o nome do projeto (HabitsTodo), selecione uma organização (opcional), e clique em Criar.
+
+![image](https://github.com/user-attachments/assets/ecbc7cd5-7e89-4d51-a599-484570d9e8e2)
+
+![image](https://github.com/user-attachments/assets/d8176de9-ac7b-4566-a04a-59bdeffcd609)
+
+3 - Com o projeto criado, o google voltará para a tela inicial, você poderá selecionar o projeto criado pela notificação (exemplo na imagem abaixo), ou clicando em "Selecione um projeto" (mesmo botão demonstrado no passo 1): 
+
+![image](https://github.com/user-attachments/assets/c6814fb3-73ee-4e12-986a-3771d15a4ff7)
+
+4 - Com o projeto selcionado, a tela abaixo deve aparecer (projeto selecionado no topo da página):
+
+
+
+
 ## Logs da aplicação
 
 ...
