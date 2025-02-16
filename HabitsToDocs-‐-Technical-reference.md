@@ -152,6 +152,21 @@ Caso você deseje permitir o funcionamento da integração com o google localmen
 
 ![image](https://github.com/user-attachments/assets/807ba2c9-2a10-4717-aec3-5237e60e3ceb)
 
+1. Preencha os campos de nome do cliente OAuth (HabitsTodo) e URL de redirecionamento da Aplicação (deve ser `http://localhost:[porta]/api/google/auth/code`).
+
+**Atenção: a porta informada deve ser a mesma que está configurada em seu HTTP_SERVER_PORT no arquivo .env do projeto**
+
+![image](https://github.com/user-attachments/assets/2ed16eb8-f1a6-432d-99a0-b25b98774f5f)
+
+1. Após clicar em criar, será retornado para a listagem de clientes oauth. Podemos então clicar no client oauth recém criado.
+
+![image](https://github.com/user-attachments/assets/20fdc315-d43d-4f93-8a23-b3d3c59ae239)
+
+1. Com a tela do cliente OAuth aberto, teremos acesso à informação do id de cliente e chave secreta:
+
+![image](https://github.com/user-attachments/assets/389d3997-f7f2-4f23-8a85-66b7f6c3a93f)
+
+
 ## Logs da aplicação
 
 ...
