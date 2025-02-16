@@ -214,7 +214,7 @@ Com a autorização concluída, o google irá redirecionar para o HabitsTodo nov
 
 Após a conclusão desta etapa, a autenticação/ autorização está concluída e a aba poderá ser fechada.
 
-OBS: Caso em algum momento do processo ocorram erros, estes serão retornados também na URL de redirecionamento, analise as mensagens indicando os erros, realize as devidas correções e recomece o processo pela URL `http://localhost/api/google/auth/setup` até que o processo seja bem sucedido.
+OBS: Caso em algum momento do processo ocorram erros, estes serão retornados também na URL de redirecionamento, analise as mensagens indicando os erros, realize as devidas correções e recomece o processo pela URL `http://localhost:[porta]/api/google/auth/setup` até que o processo seja bem sucedido.
 
 > É possível também consultar na tabela `google_o_auth_tokens` do seu banco de dados o token google persistido, garantindo que o processo foi concluído.
 
