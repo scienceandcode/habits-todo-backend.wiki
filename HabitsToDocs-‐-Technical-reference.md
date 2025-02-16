@@ -63,6 +63,16 @@ O diagrama abaixo demonstra a arquitetura e a interação entre os componentes n
 
 ### Google
 
+#### Diagrama de autenticação e autorização 
+
+Com o intuito de poder realizar integrações com o google agenda via API e obter informações como e-mail, foto de perfil e informações básicas para a integração com o HabisTodo. Foi realizado um fluxo de autorização com o google, diagramado a seguir:
+
+![google-authorization](https://github.com/user-attachments/assets/800d61bf-6f6b-4b6a-9116-6b57f3c9c9f4)
+
+#### Configurando a integração google para testes locais
+
+Caso você deseje permitir o funcionamento da integração com o google localmente, você precisará criar um projeto através do [console do google cloud](https://console.cloud.google.com).
+
 ## Logs da aplicação
 
 ...
