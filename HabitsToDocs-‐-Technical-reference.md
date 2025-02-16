@@ -186,6 +186,39 @@ Informe seu e-mail google (preferencialmente o mesmo logado no google cloud cons
 
 ![image](https://github.com/user-attachments/assets/d3eef7ac-78a1-4e30-bb49-3511b7e8f64f)
 
+Após esta configuração, você poderá fechar seu google cloud console, e executar o HabitsTodo localmente. Lembrando que deve ser executado na mesma porta que foi configurado na URL de redirecionamento cadastrada no cliente OAuth.
+
+Com a aplicação rodando, navegue até `http://localhost:[porta]/api/google/auth/setup`.
+
+Faça login com a conta google ou selecione a conta existente, lembrando que deve ser a mesma conta que você cadastrou como usuário de teste para o aplicativo.
+
+![image](https://github.com/user-attachments/assets/1ffe87d8-5e41-4660-8608-a131cf04dd06)
+
+Como o aplicativo ainda é não verificado, aparecerá a mensagem de não verificação do google, poderemos clicar em continuar:
+
+![image](https://github.com/user-attachments/assets/39a04cd3-b227-4dc0-8918-f0d3bad990ec)
+
+Caso as informações de clientID e secret configuradas no projeto estejam corretas, o google identificará o aplicativo HabitsTodo, seguiremos na opção "Continuar"
+
+![image](https://github.com/user-attachments/assets/5d1c9561-d941-4351-bb82-d6fbac500ece)
+
+Permitiremos o escopo de agenda (no checkbox) e clicaremos em continuar.
+
+**Importante: Caso não seja selecionado o escopo da agenda, a aplicação retornará um erro e irá solicitar que o aplicativo seja autorizado novamente. Desta forma, será necessário iniciar novamente o passo à passo de autorização acessando `http://localhost/api/google/auth/setup`**
+
+![image](https://github.com/user-attachments/assets/c3cbc725-9d01-4460-bdda-6660ae3a647f)
+  
+Com a autorização concluída, o google irá redirecionar para o HabitsTodo novamente e a mensagem de sucesso abaixo será exibida no navegador:
+
+![image](https://github.com/user-attachments/assets/9406dd05-a42c-4dc4-9d9f-a1e0209de87d)
+
+Após a conclusão desta etapa, a autenticação/ autorização está concluída e a aba poderá ser fechada.
+
+OBS: Caso em algum momento do processo ocorram erros, estes serão retornados também na URL de redirecionamento, analise as mensagens indicando os erros, realize as devidas correções e recomece o processo pela URL `http://localhost/api/google/auth/setup` até que o processo seja bem sucedido.
+
+> É possível também consultar na tabela `google_o_auth_tokens` do seu banco de dados o token google persistido, garantindo que o processo foi concluído.
+
+> A partir da autenticação/ autorização com google, os locais do sistema que integram com google agenda para criar eventos vinculados ao hábito do usuário irá criar os eventos e manipulá-los quando os hábitos e eventos pertencerem ao usuário com mesmo e-mail que autorizou a conta google no HabitsTodo.
 
 ## Logs da aplicação
 
