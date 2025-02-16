@@ -73,101 +73,101 @@ Com o intuito de poder realizar integrações com o google agenda via API e obte
 
 Caso você deseje permitir o funcionamento da integração com o google localmente, você precisará criar um projeto através do [console do google cloud](https://console.cloud.google.com).
 
-1. Com o login realizado e o google cloud console aberto, clique em "Selecione um projeto" ou caso um projeto já esteja selecionado, clique no botão para trocar/ criar um projeto novo:
+Com o login realizado e o google cloud console aberto, clique em "Selecione um projeto" ou caso um projeto já esteja selecionado, clique no botão para trocar/ criar um projeto novo:
 
 ![image](https://github.com/user-attachments/assets/c17a7ff8-2568-4d0a-961a-09447ce10a6b)
 
-1. Com a modal de projetos aberta, clique em "Novo projeto". Em seguida, preencha o nome do projeto (HabitsTodo), selecione uma organização (opcional), e clique em Criar.
+Com a modal de projetos aberta, clique em "Novo projeto". Em seguida, preencha o nome do projeto (HabitsTodo), selecione uma organização (opcional), e clique em Criar.
 
 ![image](https://github.com/user-attachments/assets/ecbc7cd5-7e89-4d51-a599-484570d9e8e2)
 
 ![image](https://github.com/user-attachments/assets/d8176de9-ac7b-4566-a04a-59bdeffcd609)
 
-1. Com o projeto criado, o google voltará para a tela inicial, você poderá selecionar o projeto criado pela notificação (exemplo na imagem abaixo), ou clicando em "Selecione um projeto" (mesmo botão demonstrado no passo 1): 
+Com o projeto criado, o google voltará para a tela inicial, você poderá selecionar o projeto criado pela notificação (exemplo na imagem abaixo), ou clicando em "Selecione um projeto" (mesmo botão demonstrado no passo 1): 
 
 ![image](https://github.com/user-attachments/assets/c6814fb3-73ee-4e12-986a-3771d15a4ff7)
 
-1. Com o projeto selcionado, a tela abaixo com o menu lateral deve aparecer (projeto já estará selecionado no topo da página):
+Com o projeto selcionado, a tela abaixo com o menu lateral deve aparecer (projeto já estará selecionado no topo da página):
 
 ![image](https://github.com/user-attachments/assets/b169ca21-d2fc-4fe6-8e02-121518bc307f)
 
-1. Iremos ativar o serviço do google agenda no projeto para que o aplicativo HabitsTodo consiga pedir ao usuário acesso à agenda. Para isso navegaremos até "APIs e Serviços" e selecionaremos "APIs e serviços ativados":
+Iremos ativar o serviço do google agenda no projeto para que o aplicativo HabitsTodo consiga pedir ao usuário acesso à agenda. Para isso navegaremos até "APIs e Serviços" e selecionaremos "APIs e serviços ativados":
 
 ![image](https://github.com/user-attachments/assets/f6185ac5-2596-4af8-a9b4-b26f527d81fa)
 
-1. Na tela de APIs e serviços ativados clicaremos em "Ativar APIs e serviços":
+Na tela de APIs e serviços ativados clicaremos em "Ativar APIs e serviços":
 
 ![image](https://github.com/user-attachments/assets/6c047d6b-d1b4-40d2-ae74-579703498711)
 
-1. Na tela de APIS e serviços buscaremos pelo calendar e realizaremos a busca:
+Na tela de APIS e serviços buscaremos pelo calendar e realizaremos a busca:
 
 ![image](https://github.com/user-attachments/assets/43ed733b-8aa6-4ea0-b0be-3388ac7c4461)
 
-1. Selecionaremos o Google Calendar API para ativar no projeto, e posteriormente clicaremos em "Ativar":
+Selecionaremos o Google Calendar API para ativar no projeto, e posteriormente clicaremos em "Ativar":
 
 ![image](https://github.com/user-attachments/assets/4be43160-a6bf-4a08-9019-5e286a737cf0)
 
 ![image](https://github.com/user-attachments/assets/a1967bfb-7549-4356-833e-0074b06ba790)
 
-1. Após ativar o google calendar, agora podemos clicar no menu "Credenciais", pois iremos realizar criação do cliente OAuth para poder realizar o fluxo de autorização e obter um token através do HabitsTodo.
+Após ativar o google calendar, agora podemos clicar no menu "Credenciais", pois iremos realizar criação do cliente OAuth para poder realizar o fluxo de autorização e obter um token através do HabitsTodo.
 
 ![image](https://github.com/user-attachments/assets/d6d3000c-1448-40d3-976d-95dd260f2f04)
 
-1. Ao abrir a tela de credenciais, será solicitada a configuração da tela de consentimento antes de ser possível criar o cliente.
+Ao abrir a tela de credenciais, será solicitada a configuração da tela de consentimento antes de ser possível criar o cliente.
 
 ![image](https://github.com/user-attachments/assets/16a08cd0-41c7-4eba-8433-f453de3f1632)
 
-1. Clique em "Vamos começar" para prosseguir com a configuração:
+Clique em "Vamos começar" para prosseguir com a configuração:
 
 ![image](https://github.com/user-attachments/assets/43925267-65d5-4532-9bc3-25d4bd4abac4)
 
-1. No primeiro passo, preencha "HabitsTodo" no nome do app, e selecione o seu email:
+No primeiro passo, preencha "HabitsTodo" no nome do app, e selecione o seu email:
 
 ![image](https://github.com/user-attachments/assets/5c0f8c45-7f04-4db0-9574-018d72d1ab2b)
 
 > Após preencher os dados, siga para o próximo passo.
 
-1. Selecione a opção de público externo e siga para o próximo passo:
+Selecione a opção de público externo e siga para o próximo passo:
 
 ![image](https://github.com/user-attachments/assets/7e494062-6263-4a72-87c1-46552f0d6175)
 
 > OBS: Caso sua conta google seja corporativa, será possível selecionar o público interno para o aplicativo e não será necessário adicionar e-mails de teste para integrar com o projeto localmente
 
-1. Preencha os dados de contato da sua conta google (preferencialmente o mesmo email que você está utilizando), e siga para o próxomo passo.
+Preencha os dados de contato da sua conta google (preferencialmente o mesmo email que você está utilizando), e siga para o próxomo passo.
 
 ![image](https://github.com/user-attachments/assets/9da692db-3a33-4e30-9bd4-c1fd43be9ab1)
 
-1. Concorde com os termos google e prossiga. Ao concluir essa etapa, clique em "Criar" para concluir o processo.
+Concorde com os termos google e prossiga. Ao concluir essa etapa, clique em "Criar" para concluir o processo.
 
 ![image](https://github.com/user-attachments/assets/8c204857-4145-41e1-965e-e1d62edcd2bb)
 
-1. Na tela "Visão Geral de OAuth" aberta em seguida, podemos voltar para o processo de criar as credenciais do aplicativo que integrará localmente no projeto. Seguiremos para "Clientes":
+Na tela "Visão Geral de OAuth" aberta em seguida, podemos voltar para o processo de criar as credenciais do aplicativo que integrará localmente no projeto. Seguiremos para "Clientes":
 
 ![image](https://github.com/user-attachments/assets/b1822ce3-e609-4ad1-8fb4-2974bb6b55c3)
 
-1. Podemos então clicar em "Criar cliente":
+Podemos então clicar em "Criar cliente":
 
 ![image](https://github.com/user-attachments/assets/91b300e7-cdd6-4065-ae37-2b535745cd7f)
 
-1. Selecione o tipo de aplicativo como "Aplicativo da Web":
+Selecione o tipo de aplicativo como "Aplicativo da Web":
 
 ![image](https://github.com/user-attachments/assets/807ba2c9-2a10-4717-aec3-5237e60e3ceb)
 
-1. Preencha os campos de nome do cliente OAuth (HabitsTodo) e URL de redirecionamento da Aplicação (deve ser `http://localhost:[porta]/api/google/auth/code`).
+Preencha os campos de nome do cliente OAuth (HabitsTodo) e URL de redirecionamento da Aplicação (deve ser `http://localhost:[porta]/api/google/auth/code`).
 
 **Atenção: a porta informada deve ser a mesma que está configurada em seu HTTP_SERVER_PORT no arquivo .env do projeto**
 
 ![image](https://github.com/user-attachments/assets/2ed16eb8-f1a6-432d-99a0-b25b98774f5f)
 
-1. Após clicar em criar, será retornado para a listagem de clientes oauth. Podemos então clicar no client oauth recém criado.
+Após clicar em criar, será retornado para a listagem de clientes oauth. Podemos então clicar no client oauth recém criado.
 
 ![image](https://github.com/user-attachments/assets/20fdc315-d43d-4f93-8a23-b3d3c59ae239)
 
-1. Com a tela do cliente OAuth aberto, teremos acesso à informação do id de cliente e chave secreta:
+Com a tela do cliente OAuth aberto, teremos acesso à informação do id de cliente e chave secreta:
 
 ![image](https://github.com/user-attachments/assets/70e6b54f-36ce-418d-b870-d64c5bc0bfd0)
 
-1. Atualizaremos agora as variáveis de ambiente no arquivo `.env` relativas à autenticação google:
+Atualizaremos agora as variáveis de ambiente no arquivo `.env` relativas à autenticação google:
 
 ![image](https://github.com/user-attachments/assets/b071e1f6-538c-43fc-bd34-b321b656445b)
 
