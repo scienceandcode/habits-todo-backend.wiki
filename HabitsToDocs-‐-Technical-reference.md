@@ -164,7 +164,7 @@ Caso você deseje permitir o funcionamento da integração com o google localmen
 
 1. Com a tela do cliente OAuth aberto, teremos acesso à informação do id de cliente e chave secreta:
 
-![image](https://github.com/user-attachments/assets/389d3997-f7f2-4f23-8a85-66b7f6c3a93f)
+![image](https://github.com/user-attachments/assets/70e6b54f-36ce-418d-b870-d64c5bc0bfd0)
 
 
 ## Logs da aplicação
